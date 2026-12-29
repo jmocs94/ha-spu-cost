@@ -1,0 +1,14 @@
+{
+  "domain": "spu_cost",
+  "name": "SPU Cost",
+  "after_dependencies": ["mymeter"],
+  "codeowners": ["@jmocs94"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/jmocs94/ha-spu-cost",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/jmocs94/ha-spu-cost/issues",
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
